@@ -1,0 +1,214 @@
+
+
+  .container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+
+.card {
+  display: grid;
+  grid-template-columns: 1fr 480px; 
+  background: white;
+  border: 1px solid #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  width: 1200px;    
+  height: 700px;    
+  margin-top: 67px;
+  left: 64px;
+}
+
+
+.left {
+  padding: 48px;
+}
+
+
+.right {
+  background: #0033CF;
+  color: #FFFFFF;
+  border-radius: 24px;
+}
+
+
+.hero {
+  height: 700px; 
+  background: #1e3a8a;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px;
+  left: -728px; 
+}
+
+
+.logoSmall {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.heroTitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.heroSubtitle {
+  opacity: 0.9;
+}
+
+.illustration {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.avatar {
+  width: 120px;
+  height: 160px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.face {
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+
+
+.brand {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logo {
+  background: #ffffff;
+  padding: 10px 14px;
+  margin-left: 300px;
+}
+
+
+.title {
+  font-size: 24px;
+  margin-top: 8px;
+  font-weight: 600;
+  text-align: center;
+  color: #000000;
+}
+
+.subtitle {
+  color: #8e98a8;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+}
+
+
+.label {
+  font-size: 14px;
+  color: #222222;
+  font-weight: 600;
+}
+
+.input {
+  width: 120%;
+  padding: 12px;
+  border: 0.5px solid #dedede;
+  border-radius: 4px;
+  outline: none;
+  font-weight: 400;
+  font-size: 14px;
+  color: #8e98a8;
+  margin-top: 6px;
+  margin-bottom: 4px;
+}
+
+.input:focus {
+  border-color: #0b5cff;
+  box-shadow: 0 0 0 3px rgba(11, 92, 255, 0.1);
+}
+
+
+.passwordWrapper {
+  position: relative;
+}
+
+.eyeBtn {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.inputError {
+  border-color: #ef4444;
+}
+
+.errorText {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+
+.forgot {
+  text-align: right;
+  font-size: 12px;
+  font-weight: 600;
+  color: black;
+  margin-left: 517px;
+}
+
+.primaryBtn {
+  width: 120%;
+  padding: 12px;
+  margin-top: 240px;
+  background:black;
+  border: none;
+  color: #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+.create {
+  color: black;
+  text-align: center;
+  
+}
+.signupText {
+  text-align: center;
+  margin-top: 10px;
+  color: #574f4f;
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 60px;
+}
+.loader {
+  border-top: 2px solid #0033c7; 
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  text-align: center;
+  margin-left: 290px;
+}
